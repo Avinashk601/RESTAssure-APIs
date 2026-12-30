@@ -1,0 +1,1 @@
+{"uuid":"367adcb5-c7bd-4371-9769-ce2dec725715","name":"Demo.RestAssure.coolDown","children":["757ae30f-7024-4f0d-9a40-0df531b3620c"],"description":"","befores":[],"afters":[{"name":"coolDown","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1798532870184,"stop":1798532870693}],"start":1798532870184,"stop":1798532870693}
